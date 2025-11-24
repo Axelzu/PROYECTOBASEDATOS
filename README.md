@@ -153,4 +153,19 @@ Esta sección detalla los comandos necesarios para preparar el repositorio e sub
     ```bash
     git push -u origin main
     ```
+
+6.  **Subir cambios a GitHub (Push):**
+
+    ```bash
+    git add .
+    ```
+
+    ```bash
+    git commit -m "Correcciones de rutas y finalización de documentación README y .gitignore."
+    ```
+
+    ```bash
+    git push origin main
+    ```
 ------------------------------------------------------------------
+
