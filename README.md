@@ -111,3 +111,46 @@ Vuelve a la terminal y presiona **`Ctrl + C`**.
     ```bash
     deactivate
     ```
+
+## Contribución y Despliegue (Git / GitHub)
+
+Esta sección detalla los comandos necesarios para preparar el repositorio e subir el código a GitHub. 
+**Asegúrate de ejecutar estos comandos desde la carpeta raíz de tu proyecto.**
+
+1.  **Inicializar Git y Configurar Ignorados:**
+
+    * Asegúrate de tener el archivo `.gitignore` con las entradas `venv/` y `config.json`.
+
+    ```bash
+    git init
+    ```
+
+2.  **Añadir Archivos:** El punto (`.`) añade todos los archivos nuevos o modificados, excluyendo los listados en `.gitignore`.
+
+    ```bash
+    git add .
+    ```
+
+3.  **Crear Commit (Guardar el Estado):**
+
+    ```bash
+    git commit -m "Fase 4: Implementación inicial de CRUD con Flask y SQL Server"
+    ```
+
+---------------------------------------------------------------------
+
+4.  **Conectar con el Repositorio Remoto (Solo la primera vez):**
+
+    * **Reemplaza `[URL_DEL_REPOSITORIO]`** con la dirección que te dio GitHub.
+
+    ```bash
+    git remote add origin [URL_DEL_REPOSITORIO]
+    git branch -M main
+    ```
+
+5.  **Subir el Código a GitHub (Push):**
+
+    ```bash
+    git push -u origin main
+    ```
+------------------------------------------------------------------
