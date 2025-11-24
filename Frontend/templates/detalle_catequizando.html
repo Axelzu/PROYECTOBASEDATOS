@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Detalle - ID {{ r.idCatequizando }}</h2>
+<ul>
+  <li><strong>Nombres:</strong> {{ r.Nombres }}</li>
+  <li><strong>Apellidos:</strong> {{ r.Apellidos }}</li>
+  <li><strong>Fecha Nacimiento:</strong> {{ r.FechaNacimiento }}</li>
+  <li><strong>Documento:</strong> {{ r.DocumentoIdentidad }}</li>
+  <li><strong>Caso Especial:</strong> {{ r.CasoEspecial or 'Ninguno' }}</li>
+  <li><strong>idRepresentante:</strong> {{ r.idRepresentante }}</li>
+  <li><strong>idPadrino:</strong> {{ r.idPadrino or 'Ninguno' }}</li>
+</ul>
+<p><a href="{{ url_for('editar', id=r.idCatequizando) }}">Editar</a> | <a href="{{ url_for('index') }}">Volver al Listado</a></p>
+{% endblock %}

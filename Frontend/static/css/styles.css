@@ -1,0 +1,18 @@
+/* frontend/static/css/styles.css */
+body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4;}
+header { background-color: #004d40; color: white; padding: 1em; }
+header h1 { margin:0; display: inline; }
+nav { margin-top: 10px; }
+nav a, nav span { color: white; text-decoration: none; margin-right: 10px; }
+main { max-width: 1000px; margin: 20px auto; background-color: white; padding: 20px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+table { width:100%; border-collapse: collapse; margin-top: 15px; }
+table, th, td { border: 1px solid #ccc; }
+th, td { padding: 8px; text-align: left;}
+th { background-color: #e0f2f1; }
+.flashes { list-style:none; padding: 10px; margin: 10px 0; border-radius: 4px; }
+.flash-success { background-color: #c8e6c9; color: green; border: 1px solid green; }
+.flash-danger { background-color: #ffcdd2; color: red; border: 1px solid red; }
+.flash-warning { background-color: #ffecb3; color: orange; border: 1px solid orange; }
+button { cursor: pointer; padding: 5px 10px; border: none; background-color: #004d40; color: white; border-radius: 3px;}
+form label, form input { display: block; margin-bottom: 10px; }
+form input[type="text"], form input[type="number"], form input[type="date"], form input[type="password"] { width: 100%; padding: 8px; box-sizing: border-box; }

@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>{{ accion }} Catequizando</h2>
+<form method="post">
+  <label>Nombres*: <input type="text" name="nombres" value="{{ datos.Nombres if datos else '' }}" required></label><br>
+  <label>Apellidos*: <input type="text" name="apellidos" value="{{ datos.Apellidos if datos else '' }}" required></label><br>
+  <label>Fecha Nacimiento*: <input type="date" name="fecha_nac" value="{{ datos.FechaNacimiento if datos else '' }}" {% if accion == 'Editar' %} disabled title="La fecha de nacimiento no se edita"{% endif %} required></label><br>
+  <label>Documento Identidad*: <input type="text" name="documento" value="{{ datos.DocumentoIdentidad if datos else '' }}" {% if accion == 'Editar' %} disabled title="El documento no se edita"{% endif %} required></label><br>
+  <label>Caso Especial: <input type="text" name="caso" value="{{ datos.CasoEspecial if datos else '' }}"></label><br>
+  <label>ID Representante*: <input type="number" name="idRepresentante" value="{{ datos.idRepresentante if datos else '' }}" {% if accion == 'Editar' %} disabled title="El representante no se edita"{% endif %} required></label><br>
+  <label>ID Padrino: <input type="number" name="idPadrino" value="{{ datos.idPadrino if datos else '' }}"></label><br>
+  <button type="submit">{{ accion }}</button>
+</form>
+{% endblock %}
