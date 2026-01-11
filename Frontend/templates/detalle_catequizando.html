@@ -1,14 +1,18 @@
 {% extends "base.html" %}
 {% block content %}
-<h2>Detalle - ID {{ r.idCatequizando }}</h2>
+
+<h2>Detalle Catequizando</h2>
+
 <ul>
-  <li><strong>Nombres:</strong> {{ r.Nombres }}</li>
-  <li><strong>Apellidos:</strong> {{ r.Apellidos }}</li>
-  <li><strong>Fecha Nacimiento:</strong> {{ r.FechaNacimiento }}</li>
-  <li><strong>Documento:</strong> {{ r.DocumentoIdentidad }}</li>
-  <li><strong>Caso Especial:</strong> {{ r.CasoEspecial or 'Ninguno' }}</li>
-  <li><strong>idRepresentante:</strong> {{ r.idRepresentante }}</li>
-  <li><strong>idPadrino:</strong> {{ r.idPadrino or 'Ninguno' }}</li>
+  <li><strong>ID Mongo:</strong> {{ catequizando._id }}</li>
+  <li><strong>Nombres:</strong> {{ catequizando.Nombres }}</li>
+  <li><strong>Apellidos:</strong> {{ catequizando.Apellidos }}</li>
+  <li><strong>Fecha Nacimiento:</strong> {{ catequizando.FechaNacimiento }}</li>
+  <li><strong>Documento:</strong> {{ catequizando.id_ref }}</li>
+  <li><strong>Grupo:</strong> {{ catequizando.idGrupo }}</li>
 </ul>
-<p><a href="{{ url_for('editar', id=r.idCatequizando) }}">Editar</a> | <a href="{{ url_for('index') }}">Volver al Listado</a></p>
+
+<a href="{{ url_for('editar', id=catequizando._id) }}">Editar</a> |
+<a href="{{ url_for('index') }}">Volver</a>
+
 {% endblock %}
